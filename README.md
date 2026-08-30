@@ -4,7 +4,7 @@ An interactive, visual workflow automation platform that combines **Next.js**, *
 
 ---
 
-## 📸 Project Screenshots
+## Project Screenshots
 
 ### 1. Interactive Visual Canvas & Event Console
 
@@ -28,7 +28,7 @@ _Detailed debugging view showcasing step timelines, input/output logs, and condi
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 - **Visual Graph Interface:** Powered by React Flow to support node creation, custom branching handles, edge styling, state saving (`localStorage`), and JSON exporting.
 - **Reliable Background Execution:** Orchestrated entirely via **Inngest**, ensuring durable function retries, step isolation, and event-driven architecture.
@@ -37,7 +37,7 @@ _Detailed debugging view showcasing step timelines, input/output logs, and condi
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework:** Next.js (App Router, TypeScript)
 - **Workflow Orchestration:** Inngest SDK (`v4`)
@@ -47,7 +47,7 @@ _Detailed debugging view showcasing step timelines, input/output logs, and condi
 
 ---
 
-## ⚙️ Getting Started Locally
+## Getting Started Locally
 
 1. **Clone the repository:**
    ```bash
